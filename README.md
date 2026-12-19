@@ -1,5 +1,9 @@
 # BenchInterlace
 
+**Interactive demo** · [Explore 256 orders for eight timing pairs](https://loaff123.github.io/benchinterlace/)
+
+**交互演示** · [查看八组计时的 256 种顺序](https://loaff123.github.io/benchinterlace/#zh)
+
 Stage 2 alpha: a bounded offline plan → run → analyze → verify workflow for comparing two trusted foreground commands on one workload.
 
 Production plan creation and one-shot Linux collection now accompany the Stage 1 exact-analysis core. This is still an alpha: Linux/CPython 3.12 and 3.13 were independently tested before publication; hosted CI checks Python 3.11–3.13, and macOS/Windows qualification remains open, and nothing here establishes authentic provenance or a performance win. The included teaching examples are original synthetic data, not measurements.
